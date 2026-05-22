@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhivakar Online Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <h2>Dhivakar Online Store</h2>
+        <div class="cart-info">
+            Items : <span id="itemCount">0</span> |
+            Total : $<span id="priceTotal">0</span>
+        </div>
+    </nav>
+    <section class="top-section">
+        <input type="text" id="searchBox" placeholder="Search Products...">
+        <div class="category-buttons">
+            <button class="categoryBtn" data-category="all">All</button>
+            <button class="categoryBtn" data-category="electronics">Electronics</button>
+            <button class="categoryBtn" data-category="jewelery">Jewelery</button>
+            <button class="categoryBtn" data-category="men's clothing">Men's Clothing</button>
+            <button class="categoryBtn" data-category="women's clothing">Women's Clothing</button>
+        </div>
+    </section>
+    <div id="loadingText">Loading Products... </div>
+    <div id="errorText">Failed To Load Data</div>
+    <main id="productArea"></main>
+    <section id="cartSection">
+        <h2>Cart Products</h2>
+        <div id="cartItems">
+            <p>Your cart is empty</p>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
